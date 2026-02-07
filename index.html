@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfriQuant Scoring | Infrastructure de Confiance Financière</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #004d4d, #001f3f);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #2dd4bf, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#000d1a] text-gray-200">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-teal-500 rounded-lg flex items-center justify-center font-bold text-[#001f3f]">AQ</div>
+                <span class="text-xl font-bold tracking-tight text-white">AfriQuant<span class="text-teal-400">.ai</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+                <a href="#problem" class="hover:text-teal-400 transition">Problème</a>
+                <a href="#tech" class="hover:text-teal-400 transition">Technologie</a>
+                <a href="#business" class="hover:text-teal-400 transition">Modèle</a>
+            </div>
+            <button class="bg-teal-500 hover:bg-teal-400 text-[#001f3f] px-6 py-2 rounded-full text-sm font-bold transition transform hover:scale-105">
+                Demander Démo
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 overflow-hidden hero-gradient">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 bg-white/5 border border-white/10 px-3 py-1 rounded-full text-teal-400 text-xs font-bold mb-6">
+                    <span class="w-2 h-2 bg-teal-400 rounded-full animate-pulse"></span>
+                    <span>PROPRIETARY QUANT ALGORITHMS</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight mb-8">
+                    L'infrastructure de <span class="text-gradient">confiance</span> pour le crédit en Afrique.
+                </h1>
+                <p class="text-xl text-gray-400 mb-10 leading-relaxed">
+                    Donnez une identité financière aux 80% d'invisibles. Notre infrastructure API transforme les données alternatives en scores de crédit précis et instantanés pour la zone UEMOA.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <button class="bg-teal-500 hover:bg-teal-400 text-[#001f3f] px-8 py-4 rounded-xl font-bold text-lg flex items-center justify-center group">
+                        Commencer l'intégration
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition"></i>
+                    </button>
+                    <button class="border border-white/20 hover:bg-white/5 text-white px-8 py-4 rounded-xl font-bold text-lg">
+                        Voir la Documentation
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Abstract Visual -->
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-20 hidden lg:block">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 0,200 Q 100,100 200,200 T 400,200" fill="none" stroke="#2dd4bf" stroke-width="2" />
+                <path d="M 0,250 Q 100,150 200,250 T 400,250" fill="none" stroke="#3b82f6" stroke-width="1" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 border-y border-white/5 bg-black/20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">99.8%</div>
+                <div class="text-sm text-gray-500">Disponibilité API</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">< 2s</div>
+                <div class="text-sm text-gray-500">Temps de Scoring</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">-25%</div>
+                <div class="text-sm text-gray-500">Taux de NPL</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white">100%</div>
+                <div class="text-sm text-gray-500">Conformité BCEAO</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Solution -->
+    <section id="problem" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-white mb-6">Le fossé du crédit : L'invisible devient risqué.</h2>
+                <p class="text-gray-400 mb-6 italic">
+                    "Sans historique de crédit bancaire, des millions d'entrepreneurs africains sont exclus du capital, freinant la croissance de tout un continent."
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-red-500/10 p-2 rounded-lg"><i data-lucide="x-circle" class="text-red-500 w-6 h-6"></i></div>
+                        <div>
+                            <h4 class="text-white font-semibold">Absence de Credit Bureau</h4>
+                            <p class="text-sm text-gray-500">Moins de 10% de couverture dans la zone UEMOA.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-teal-500/10 p-2 rounded-lg"><i data-lucide="check-circle" class="text-teal-500 w-6 h-6"></i></div>
+                        <div>
+                            <h4 class="text-white font-semibold">La Solution AfriQuant</h4>
+                            <p class="text-sm text-gray-500">Utilisation des flux Mobile Money et des comportements numériques.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-effect p-8 rounded-3xl relative">
+                <div class="absolute -top-4 -right-4 w-24 h-24 bg-teal-500/20 blur-3xl"></div>
+                <div class="space-y-4">
+                    <div class="h-2 w-1/2 bg-white/10 rounded"></div>
+                    <div class="flex justify-between items-center py-4 border-b border-white/5">
+                        <span class="text-sm text-gray-400">Probabilité de Défaut (PD)</span>
+                        <span class="text-teal-400 font-bold">0.042</span>
+                    </div>
+                    <div class="flex justify-between items-center py-4 border-b border-white/5">
+                        <span class="text-sm text-gray-400">Score de Confiance</span>
+                        <span class="text-teal-400 font-bold">842/1000</span>
+                    </div>
+                    <div class="pt-4">
+                        <div class="w-full bg-white/5 h-2 rounded-full overflow-hidden">
+                            <div class="bg-teal-500 h-full w-[84%]"></div>
+                        </div>
+                    </div>
+                    <div class="text-xs text-gray-500 mt-4 font-mono">
+                        MODÈLE : XGBoost Optimized | R² = 0.89
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Section -->
+    <section id="tech" class="py-24 bg-[#001429]">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-16 text-center">Une technologie de niveau <span class="text-teal-400">Quant</span>.</h2>
+            <div class="grid md:grid-cols-3 gap-12 text-left">
+                <div class="glass-effect p-8 rounded-2xl hover:border-teal-500/50 transition cursor-default">
+                    <i data-lucide="cpu" class="text-teal-400 mb-6 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold text-white mb-4">ML Non-Linéaire</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Nous utilisons des architectures Gradient Boosting pour capturer les corrélations subtiles entre habitudes de recharge et solvabilité.
+                    </p>
+                </div>
+                <div class="glass-effect p-8 rounded-2xl hover:border-teal-500/50 transition cursor-default">
+                    <i data-lucide="eye" class="text-teal-400 mb-6 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold text-white mb-4">IA Explicable (XAI)</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Pas de boîte noire. Nous fournissons aux banques les valeurs de SHAP pour justifier chaque refus ou acceptation de crédit.
+                    </p>
+                </div>
+                <div class="glass-effect p-8 rounded-2xl hover:border-teal-500/50 transition cursor-default">
+                    <i data-lucide="shield-check" class="text-teal-400 mb-6 w-10 h-10"></i>
+                    <h3 class="text-xl font-bold text-white mb-4">Sécurité Militaire</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Chiffrement homomorphe des données. Nous scorons les profils sans jamais exposer l'identité personnelle des utilisateurs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section id="business" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-white mb-4">Conçu pour l'Échelle.</h2>
+            <p class="text-gray-500">Le modèle SaaS qui rend la croissance bancaire indolore.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="border border-white/10 rounded-3xl p-8 flex flex-col items-center">
+                <span class="text-gray-400 text-sm mb-4 uppercase tracking-widest">Setup</span>
+                <div class="text-4xl font-bold text-white mb-6">Implémentation</div>
+                <p class="text-center text-gray-500 mb-8">Intégration fluide de notre API avec votre Core Banking System.</p>
+                <div class="mt-auto font-bold text-teal-400">À partir de 10M FCFA</div>
+            </div>
+            <div class="border-2 border-teal-500 rounded-3xl p-10 flex flex-col items-center bg-teal-500/5 relative scale-105 shadow-2xl shadow-teal-500/10">
+                <div class="absolute -top-4 bg-teal-500 text-[#001f3f] px-4 py-1 rounded-full text-xs font-bold uppercase">Populaire</div>
+                <span class="text-gray-400 text-sm mb-4 uppercase tracking-widest">Usage</span>
+                <div class="text-4xl font-bold text-white mb-6">API Scoring</div>
+                <p class="text-center text-gray-500 mb-8">Paiement à l'usage. Parfait pour les IMF et banques digitales en pleine croissance.</p>
+                <div class="mt-auto text-center">
+                    <div class="text-4xl font-bold text-white">250 FCFA</div>
+                    <div class="text-sm text-teal-500">Par Appel API</div>
+                </div>
+            </div>
+            <div class="border border-white/10 rounded-3xl p-8 flex flex-col items-center">
+                <span class="text-gray-400 text-sm mb-4 uppercase tracking-widest">Enterprise</span>
+                <div class="text-4xl font-bold text-white mb-6">Volume</div>
+                <p class="text-center text-gray-500 mb-8">Plus de 200k appels par mois ? Profitez de tarifs dégressifs personnalisés.</p>
+                <div class="mt-auto font-bold text-teal-400">Sur Devis</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 max-w-7xl mx-auto px-6 mb-20">
+        <div class="bg-gradient-to-r from-teal-600 to-blue-700 rounded-3xl p-12 text-center text-white">
+            <h2 class="text-4xl font-bold mb-6">Bâtissons le futur de la finance africaine.</h2>
+            <p class="text-teal-100 text-xl mb-10 max-w-2xl mx-auto">
+                Devenez partenaire d'AfriQuant et commencez à prêter en toute confiance au secteur informel dès aujourd'hui.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-white text-blue-700 px-10 py-4 rounded-xl font-bold text-lg hover:bg-teal-50 transition">
+                    Contacter un de nos Quants
+                </button>
+                <button class="bg-black/20 border border-white/30 px-10 py-4 rounded-xl font-bold text-lg hover:bg-black/30 transition">
+                    Télécharger le Livre Blanc
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:row justify-between items-center space-y-6 md:space-y-0">
+            <div class="flex items-center space-x-2">
+                <div class="w-6 h-6 bg-teal-500 rounded flex items-center justify-center font-bold text-[#001f3f] text-xs">AQ</div>
+                <span class="font-bold text-white">AfriQuant Scoring</span>
+            </div>
+            <div class="text-gray-500 text-sm">
+                &copy; 2026 AfriQuant Technologies. Né à CY Cergy Paris Université. Déployé en Côte d'Ivoire.
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-500 hover:text-white"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-white"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
